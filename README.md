@@ -2,7 +2,7 @@
 
 Summer 2028 investment banking, sales and trading, private equity and asset management internships in New York, for current sophomores (class of 2029).
 
-**108 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 28, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2028-summer/new-york?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.top-search).
+**108 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2028-summer/new-york?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.top-search).
 
 Jump to: [More closing dates](#more-closing-dates) · [Investment banking (87)](#investment-banking-87) · [Trading, hedge funds and quant (11)](#trading-hedge-funds-and-quant-11) · [Private equity, credit and venture (3)](#private-equity-credit-and-venture-3) · [Asset management and equity research (3)](#asset-management-and-equity-research-3) · [Real estate (4)](#real-estate-4) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
