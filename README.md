@@ -1,5 +1,7 @@
 # Summer 2028 Finance Internships in New York
 
+**[Which cities have summer 2028 investment banking internships open?](https://www.bellavego.com/answers/summer-2028-investment-banking-internships-by-city?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.answer)** As of December 29, 2026, BellAveGo lists 186 summer 2028 investment banking internships at 35 employers, in 25 cities. Most are in New York (98), Chicago (36), San Francisco (25), Boston (11), Houston (9), Los Angeles (9), Atlanta (7), Charlotte (5).
+
 Summer 2028 investment banking, sales and trading, private equity and asset management internships in New York, for current sophomores (class of 2029).
 
 **107 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2028-summer/new-york?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.top-search).
