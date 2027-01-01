@@ -6,6 +6,8 @@ Summer 2028 investment banking, sales and trading, private equity and asset mana
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.top-account).** Free account with Google, no card. You need it to apply, and it shows the 26 newest roles here now ([titles](#new-in-the-last-3-days-26)).
 
+**Posted Jan 1: 26 summer 2028 programs at 6 employers.** Morgan Stanley (8), Truist Securities (6), Bank of America (4), CIBC (4), Wells Fargo (3), Nomura (1). [Open them free with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.top-opened).
+
 **Newest free jobs**
 
 - [2028 Blackstone Real Estate Partners Summer Analyst](https://www.bellavego.com/jobs/blackstone-2028-blackstone-real-estate-partners-summer-analyst-57228c9?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.top-free) · Blackstone · New York, NY · $110K yearly rate · posted Dec 29
