@@ -27,15 +27,9 @@ Jump to: [Investment banking (88)](#investment-banking-88) · [Trading, hedge fu
 
 **Closest lists:** [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships) · [Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships) · [Summer 2028 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2028-private-equity-internships) · [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc) · [Summer 2028 Finance Internships in Chicago](https://github.com/bellavego/summer-2028-finance-internships-chicago)
 
-**[Which cities have summer 2028 investment banking internships open?](https://www.bellavego.com/answers/summer-2028-investment-banking-internships-by-city?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.answer)** As of December 31, 2026, BellAveGo lists 186 summer 2028 investment banking internships at 35 employers, in 25 cities. Most are in New York (98), Chicago (36), San Francisco (25), Boston (11), Houston (9), Los Angeles (9), Atlanta (7), Charlotte (5).
-
-**120 open postings from 37 employers on our board**.
-
-**Employers with the most open roles:** BMO Capital Markets (12), Barclays (7), Guggenheim Securities (7), Cantor Fitzgerald (6), Lazard (6), Moelis (6). 70 postings state pay and 24 state a closing date.
-
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2028-finance-internships-nyc/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**[Which cities have summer 2028 investment banking internships open?](https://www.bellavego.com/answers/summer-2028-investment-banking-internships-by-city?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.answer)** As of December 31, 2026, BellAveGo lists 186 summer 2028 investment banking internships at 35 employers, in 25 cities. Most are in New York (98), Chicago (36), San Francisco (25), Boston (11), Houston (9), Los Angeles (9), Atlanta (7), Charlotte (5).
 
 ## More closing dates
 
@@ -204,6 +198,14 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 | 2028 Real Estate Debt Strategies Summer Analyst | New York, NY | [Opens Jan 1](https://www.bellavego.com/internships/2028-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.locked) · [See it free](https://www.bellavego.com/sign-up?role=f97dc61&utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.locked-trial) |
 | 2028 Real Estate ICS Summer Analyst | New York, NY | [Opens Jan 1](https://www.bellavego.com/internships/2028-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.locked) · [See it free](https://www.bellavego.com/sign-up?role=d0d0d40&utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.locked-trial) |
 | 2028 Real Estate Core+ Summer Analyst | New York, NY | [Opens Jan 1](https://www.bellavego.com/internships/2028-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.locked) · [See it free](https://www.bellavego.com/sign-up?role=23f5de6&utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.locked-trial) |
+
+## This list in numbers
+
+**120 open postings from 37 employers on our board**.
+
+**Employers with the most open roles:** BMO Capital Markets (12), Barclays (7), Guggenheim Securities (7), Cantor Fitzgerald (6), Lazard (6), Moelis (6). 70 postings state pay and 24 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2028-finance-internships-nyc/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
