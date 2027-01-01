@@ -234,7 +234,7 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 
 **Employers with the most open roles:** BMO Capital Markets (12), Blackstone (11), Barclays (7), Guggenheim Securities (7), Cantor Fitzgerald (6), Lazard (6). 85 postings state pay and 24 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2028-finance-internships-nyc/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2028-finance-internships-nyc/issues/new?template=role.yml).
 
 ## How to read this list
 
@@ -246,7 +246,9 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 
 - [Summer 2028 internship tracker](https://www.bellavego.com/summer-2028-tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.tracker): banks and funds with a summer 2028 role on our board, with closing dates, pay and cities.
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.sheet)).
-- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.calendar) for Google, Apple or Outlook.
+- [Finance internship tracker](https://github.com/bellavego/finance-internship-tracker): a spreadsheet for Excel and Google Sheets with the open programs filled in.
+- [Internship deadlines calendar](https://github.com/bellavego/finance-internship-deadlines-calendar): closing dates for Google, Apple or Outlook.
+- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.answers).
 
 Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2028-summer/new-york?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-nyc&utm_content=summer-2028-finance-internships-nyc.trial). Free with a Google account, no card.
